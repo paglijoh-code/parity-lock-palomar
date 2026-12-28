@@ -10,7 +10,7 @@ jobs:
     uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
     with:
       repository: paglijoh-code/parity-lock-palomar
-      commit: 0cd2674cd7ebe267b1ba6b4cca5c305b09e75133
+      commit: ca25107bf7c3944bf1694c17aff95d93700c03e0
       pipeline_commit: e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
       request_id: preflight001
       mode: full
