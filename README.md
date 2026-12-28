@@ -31,7 +31,8 @@ only if it has a parity lock. **It does not say which of the two cases holds.**
 ## The source
 
 Johnny Paglino, *The Kolakoski sequence is morphic if and only if it has a parity lock*, December 2026,
-unpublished. The paper is a rewritten version of a part of a note that has been public since 18 December 2026:
+[hexagon:2612.09754](https://hexagonmath.org/abs/2612.09754). The paper is a rewritten version of a part of a
+note that has been public since 18 December 2026:
 <https://github.com/paglijoh-code/kolakoski-results>, folder `results/structure/parity-lock-morphicity`. In the
 note the equivalence is part of Theorem A. The numbers here are those of the paper.
 

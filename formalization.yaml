@@ -27,13 +27,14 @@ sources:
   - title: "The Kolakoski sequence is morphic if and only if it has a parity lock"
     authors:
       - "Johnny Paglino"
+    id: "hexagon:2612.09754"
     type: "paper"
-    location: "https://github.com/paglijoh-code/kolakoski-results/tree/main/results/structure/parity-lock-morphicity"
+    location: "https://hexagonmath.org/abs/2612.09754"
     relationship: "formalizes"
     note: >-
-      Theorem 2. The paper is dated December 2026 and is not published. It is a rewritten version of a part
-      of the public note at the given location (first public on 18 December 2026), where the equivalence is
-      part of Theorem A. The author's ORCID is 0009-0004-6768-9612. The author of the paper is also the
+      Theorem 2. The paper was published on Hexagon on 28 December 2026. It is a rewritten version of a part
+      of a public note (first public on 18 December 2026, https://github.com/paglijoh-code/kolakoski-results,
+      folder results/structure/parity-lock-morphicity), where the equivalence is part of Theorem A. The author's ORCID is 0009-0004-6768-9612. The author of the paper is also the
       author of this formalization.
     author_endorsement: "participated"
   - title: "The complexity of smooth words over binary alphabets"
